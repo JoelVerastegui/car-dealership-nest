@@ -67,4 +67,8 @@ export class CarsService {
 
     return { message: 'Car removed successfully.' };
   }
+
+  fillCarsWithSeedData(cars: Car[]) {
+    this.cars = cars;
+  }
 }
